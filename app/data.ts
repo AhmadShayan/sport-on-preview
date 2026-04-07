@@ -1,0 +1,15 @@
+export const business = {
+  name: "Sport On",
+  shortName: "Sport On",
+  tagline: "Game on. Every day.",
+  city: "Clifton",
+  cityLong: "Block 3, Clifton, Karachi",
+  address: "Block 3, Clifton, Karachi, Pakistan",
+  phone: "0311 7767866",
+  phoneIntl: "923117767866",
+  rating: 4.4,
+  reviewCount: 73,
+  placeId: "ChIJE4W6YwA9sz4RUA6zAs_7sPU",
+  hoursSummary: "Open daily",
+  googleMapsQuery: "Sport On Clifton Block 3 Karachi",
+};
